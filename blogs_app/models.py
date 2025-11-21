@@ -19,6 +19,7 @@ class Category(models.Model):
 STATUS_CHOICES = (
     (0, 'DRAFT'),
     (1, 'Published')
+    
 )
 
     
